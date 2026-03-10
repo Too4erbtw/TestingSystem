@@ -1,0 +1,346 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\testattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\testattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\data\\configurations\\attemptanswerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\data\\configurations\\attemptanswerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\data\\configurations\\questionoptionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\data\\configurations\\questionoptionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\data\\configurations\\questionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\data\\configurations\\questionconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\questionoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\questionoption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\data\\configurations\\testattemptconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\data\\configurations\\testattemptconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\data\\configurations\\testconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\data\\configurations\\testconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\data\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\attemptanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\attemptanswer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\enums\\accesstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\enums\\accesstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\enums\\teststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\enums\\teststatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\enums\\questionstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\enums\\questionstype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\migrations\\20260310114744_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\migrations\\20260310114744_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\data\\testingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\data\\testingdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\models\\question.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|c:\\users\\1111\\desktop\\too4erbtw\\testingsystem\\testingsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2565B2B6-97AE-B61D-CA2B-EB7F3B5CAA8F}|TestingSystem\\TestingSystem.csproj|solutionrelative:testingsystem\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260310114744_Init.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Migrations\\20260310114744_Init.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Migrations\\20260310114744_Init.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Migrations\\20260310114744_Init.cs",
+              "RelativeToolTip": "TestingSystem\\Migrations\\20260310114744_Init.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:47:45.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Data\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "TestingSystem\\Data\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwCEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:19:42.384Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TestConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\TestConfiguration.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Data\\Configurations\\TestConfiguration.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\TestConfiguration.cs",
+              "RelativeToolTip": "TestingSystem\\Data\\Configurations\\TestConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:19:31.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestAttemptConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\TestAttemptConfiguration.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Data\\Configurations\\TestAttemptConfiguration.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\TestAttemptConfiguration.cs",
+              "RelativeToolTip": "TestingSystem\\Data\\Configurations\\TestAttemptConfiguration.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwBcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:19:18.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "QuestionOptionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\QuestionOptionConfiguration.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Data\\Configurations\\QuestionOptionConfiguration.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\QuestionOptionConfiguration.cs",
+              "RelativeToolTip": "TestingSystem\\Data\\Configurations\\QuestionOptionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:18:50.877Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "QuestionConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\QuestionConfiguration.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Data\\Configurations\\QuestionConfiguration.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\QuestionConfiguration.cs",
+              "RelativeToolTip": "TestingSystem\\Data\\Configurations\\QuestionConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:18:19.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AttemptAnswerConfiguration.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\AttemptAnswerConfiguration.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Data\\Configurations\\AttemptAnswerConfiguration.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\Configurations\\AttemptAnswerConfiguration.cs",
+              "RelativeToolTip": "TestingSystem\\Data\\Configurations\\AttemptAnswerConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:18:04.209Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TestingDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\TestingDbContext.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Data\\TestingDbContext.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Data\\TestingDbContext.cs",
+              "RelativeToolTip": "TestingSystem\\Data\\TestingDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAxwB8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T11:07:48.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\User.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:37:08.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestAttempt.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\TestAttempt.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\TestAttempt.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\TestAttempt.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\TestAttempt.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:37:02.619Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Test.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Test.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\Test.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Test.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\Test.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBQAAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:36:53.514Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "QuestionOption.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\QuestionOption.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\QuestionOption.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\QuestionOption.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\QuestionOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:36:46.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Question.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Question.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\Question.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Question.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\Question.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:36:31.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AttemptAnswer.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\AttemptAnswer.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\AttemptAnswer.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\AttemptAnswer.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\AttemptAnswer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:36:18.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "TestStatus.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Enums\\TestStatus.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\Enums\\TestStatus.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Enums\\TestStatus.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\Enums\\TestStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:34:15.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "QuestionsType.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Enums\\QuestionsType.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\Enums\\QuestionsType.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Enums\\QuestionsType.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\Enums\\QuestionsType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:34:05.865Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AccessType.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Enums\\AccessType.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\Models\\Enums\\AccessType.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\Models\\Enums\\AccessType.cs",
+              "RelativeToolTip": "TestingSystem\\Models\\Enums\\AccessType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:33:50.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TestingSystem\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\MainWindow.xaml",
+              "RelativeToolTip": "TestingSystem\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-05T11:27:32.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TestingSystem\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\1111\\Desktop\\Too4erbtw\\TestingSystem\\TestingSystem\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TestingSystem\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T11:27:31.192Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
